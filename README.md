@@ -15,6 +15,25 @@ Xây phần lõi cơ sở tri thức quy trình nghiệp vụ (BPKB core) từ v
 
 Kết quả được so với 12 bộ ba `<Actor, Process, Object>` của chuyên gia bằng Precision, Recall và F1 (chấm thủ công, cách chấm rộng).
 
+## Đáp án của chuyên gia (12 bộ ba)
+
+Lấy từ cột "Human Judgement" trong bài báo gốc, dùng làm chuẩn để chấm.
+
+| # | Actor | Process | Object |
+|---|---|---|---|
+| 1 | customer | to fill in | order |
+| 2 | customer | to submit | order |
+| 3 | shop | to receive | order |
+| 4 | shop | to produce | dough |
+| 5 | customer | to provide | payment |
+| 6 | cook | to put | order |
+| 7 | cook | to prepare | pizza |
+| 8 | cook | to cook | pizza |
+| 9 | cook | to alert | delivery-boy |
+| 10 | delivery-boy | to collect | pizza |
+| 11 | delivery-boy | to start | delivery trip |
+| 12 | delivery-boy | to achieve | delivery |
+
 ## Cấu trúc thư mục
 
 | Thư mục / file | Nội dung |
@@ -60,3 +79,4 @@ Kịch bản 3 (nhóm bổ sung, mỗi prompt chạy ba lần): F1 trung bình c
 ## Hạn chế
 
 Chỉ dùng một ví dụ, mỗi trường hợp chạy một đến ba lần, việc chấm điểm do nhóm tự làm thủ công, và danh sách Actor trong mã SpaCy của tác giả được viết cứng cho bài toán pizza. Các kết luận chỉ mang tính chỉ báo.
+
